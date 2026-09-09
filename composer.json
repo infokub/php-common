@@ -1,0 +1,13 @@
+{
+    "name": "infokub/common",
+    "description": "Infokub cross-cutting infrastructure (logging, ...)",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Infokub\\Common\\": "src/"
+        }
+    },
+    "require": {
+        "php": "^8.3"
+    }
+}
